@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kesar Bakes | Homemade Happiness</title>
+
+    <meta name="description" content="Discover delicious homemade cakes, cookies and brownies at Kesar Bakes, Indore.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#" class="logo">
+                Kesar<span>Bakes.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact" class="nav-btn">Order Now</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content container">
+
+            <div class="hero-text">
+
+                <span class="tag">BAKED WITH LOVE ❤️</span>
+
+                <h1>
+                    Happiness is<br>
+                    <span>Homemade.</span>
+                </h1>
+
+                <p>
+                    Freshly baked happiness delivered to your doorstep.
+                    Experience the magic of homemade cakes, cookies
+                    and delicious treats.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn primary-btn">
+                        Explore Menu →
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Order Now
+                    </a>
+                </div>
+
+                <div class="hero-info">
+                    <div>
+                        <h3>100%</h3>
+                        <p>Freshly Baked</p>
+                    </div>
+
+                    <div>
+                        <h3>Homemade</h3>
+                        <p>With Love</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&q=80"
+                    alt="Beautiful freshly baked chocolate celebration cake">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OFFER SECTION -->
+    <section class="offer container">
+
+        <div>
+            <span>🎁 SPECIAL OFFER</span>
+            <h2>Get 10% OFF on your first order!</h2>
+            <p>Use code FIRSTBITE at checkout.</p>
+        </div>
+
+        <div class="offer-code">
+            FIRSTBITE
+        </div>
+
+    </section>
+
+
+    <!-- MENU SECTION -->
+    <section class="menu-section section-padding" id="menu">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>OUR SPECIALITIES</span>
+                <h2>Made Fresh, Just for You</h2>
+                <p>Discover your favourite homemade treats.</p>
+            </div>
+
+
+            <div class="menu-grid">
+
+                <!-- PRODUCT 1 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80"
+                        alt="Kesar pista celebration cake">
+
+                    <div class="card-content">
+                        <span class="category">CAKES</span>
+                        <h3>Kesar Pista Cake</h3>
+                        <p>500 g · Rich and delicious homemade cake.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹650</h4>
+                            <button class="order-btn" data-product="Kesar Pista Cake">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80"
+                        alt="Chocolate truffle cake">
+
+                    <div class="card-content">
+                        <span class="category">CAKES</span>
+                        <h3>Chocolate Truffle Cake</h3>
+                        <p>500 g · Rich chocolate flavour.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹600</h4>
+                            <button class="order-btn" data-product="Chocolate Truffle Cake">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=600&q=80"
+                        alt="Custom birthday cake">
+
+                    <div class="card-content">
+                        <span class="category">CAKES</span>
+                        <h3>Custom Birthday Cake</h3>
+                        <p>Personalised cakes for special occasions.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹1,200/kg</h4>
+                            <button class="order-btn" data-product="Custom Birthday Cake">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80"
+                        alt="Homemade cookies">
+
+                    <div class="card-content">
+                        <span class="category">COOKIES</span>
+                        <h3>Atta Jaggery Cookies</h3>
+                        <p>250 g · Homemade traditional cookies.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹220</h4>
+                            <button class="order-btn" data-product="Atta Jaggery Cookies">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1612197527273-3d0b4a2e1f5c?w=600&q=80"
+                        alt="Crunchy homemade crackers">
+
+                    <div class="card-content">
+                        <span class="category">COOKIES</span>
+                        <h3>Millet Crackers</h3>
+                        <p>200 g · Crunchy homemade snack.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹180</h4>
+                            <button class="order-btn" data-product="Millet Crackers">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80"
+                        alt="Chocolate eggless brownies">
+
+                    <div class="card-content">
+                        <span class="category">BROWNIES</span>
+                        <h3>Eggless Brownies</h3>
+                        <p>Box of 6 · Soft chocolate brownies.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹360</h4>
+                            <button class="order-btn" data-product="Eggless Brownies">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 7 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600&q=80"
+                        alt="Freshly decorated cupcakes">
+
+                    <div class="card-content">
+                        <span class="category">CUPCAKES</span>
+                        <h3>Rose Milk Cupcakes</h3>
+                        <p>Box of 4 · Sweet and delightful.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹320</h4>
+                            <button class="order-btn" data-product="Rose Milk Cupcakes">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 8 -->
+                <div class="menu-card">
+
+                    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484df?w=600&q=80"
+                        alt="Fresh homemade banana bread">
+
+                    <div class="card-content">
+                        <span class="category">HEALTHY BAKES</span>
+                        <h3>Whole-Wheat Banana Bread</h3>
+                        <p>Freshly baked homemade banana bread.</p>
+
+                        <div class="card-bottom">
+                            <h4>₹280</h4>
+                            <button class="order-btn" data-product="Whole-Wheat Banana Bread">Order +</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section-padding" id="about">
+
+        <div class="container about-grid">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&q=80"
+                    alt="Warm home kitchen baking environment">
+            </div>
+
+            <div class="about-content">
+
+                <span class="tag">OUR STORY</span>
+
+                <h2>A Little Kitchen,<br>A Lot of Love.</h2>
+
+                <p>
+                    Kesar Bakes is a home bakery in Indore,
+                    started by a mother-and-daughter team in 2021.
+                </p>
+
+                <p>
+                    We believe every celebration deserves something
+                    special. That's why we prepare our treats fresh
+                    with love and care.
+                </p>
+
+                <div class="features">
+
+                    <div>✓ Freshly Baked</div>
+                    <div>✓ Homemade Goodness</div>
+                    <div>✓ Quality Ingredients</div>
+                    <div>✓ Custom Celebrations</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-section section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>WHY KESAR BAKES?</span>
+                <h2>Love in Every Bite</h2>
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+                    <div class="why-icon">🍰</div>
+                    <h3>Freshly Baked</h3>
+                    <p>Every treat is prepared fresh for your order.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">❤️</div>
+                    <h3>Made with Love</h3>
+                    <p>Homemade recipes with care in every bite.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">🌿</div>
+                    <h3>Eggless Options</h3>
+                    <p>Everything is eggless unless requested otherwise.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">🚚</div>
+                    <h3>Free Delivery</h3>
+                    <p>Free delivery within 5 km on orders above ₹800.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REVIEWS -->
+    <section class="reviews-section section-padding" id="reviews">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>HAPPY CUSTOMERS</span>
+                <h2>Sweet Words from Our Customers</h2>
+            </div>
+
+            <div class="review-grid">
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "The kesar pista cake was the star of
+                        my mother's birthday."
+                    </p>
+                    <h4>Happy Customer</h4>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "Cookies that taste like home,
+                        and the delivery was on time."
+                    </p>
+                    <h4>Happy Customer</h4>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "Ordered brownies for office twice
+                        in one week."
+                    </p>
+                    <h4>Happy Customer</h4>
+                </div>
+
+            </div>
+
+            <p class="review-note">
+                Sample fictional customer reviews for this project.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORDER SECTION -->
+    <section class="contact-section section-padding" id="contact">
+
+        <div class="container contact-grid">
+
+            <div class="contact-info">
+
+                <span class="tag">LET'S CONNECT</span>
+
+                <h2>Make Your Day<br>Extra Sweet!</h2>
+
+                <p>
+                    Have a celebration coming up?
+                    Tell us what you need. We'd love to bake for you.
+                </p>
+
+                <div class="contact-detail">
+                    <h3>📍 Location</h3>
+                    <p>Indore, Madhya Pradesh</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>🕒 Opening Hours</h3>
+                    <p>Tuesday – Sunday</p>
+                    <p>10:00 AM – 8:00 PM</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>🎂 Custom Orders</h3>
+                    <p>Please order custom cakes 24 hours in advance.</p>
+                </div>
+
+            </div>
+
+
+            <form class="order-form" id="orderForm">
+
+                <h2>Order Enquiry</h2>
+
+                <p>Fill in your details below.</p>
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your name" required
+                    minlength="2">
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter 10-digit phone number"
+                    pattern="[0-9]{10}" required>
+
+                <label for="product">Choose Your Product</label>
+
+                <select id="product" required>
+                    <option value="">Select a product</option>
+                    <option>Kesar Pista Cake</option>
+                    <option>Chocolate Truffle Cake</option>
+                    <option>Custom Birthday Cake</option>
+                    <option>Atta Jaggery Cookies</option>
+                    <option>Millet Crackers</option>
+                    <option>Eggless Brownies</option>
+                    <option>Rose Milk Cupcakes</option>
+                    <option>Whole-Wheat Banana Bread</option>
+                </select>
+
+                <label for="message">Additional Details</label>
+
+                <textarea id="message"
+                    placeholder="Tell us your requirements..."
+                    rows="4"></textarea>
+
+                <button type="submit" class="btn primary-btn submit-btn">
+                    Submit Enquiry →
+                </button>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#" class="logo footer-logo">
+                    Kesar<span>Bakes.</span>
+                </a>
+
+                <p>Homemade happiness, freshly baked with love.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Kesar Bakes. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
